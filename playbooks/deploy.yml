@@ -1,0 +1,17 @@
+---
+- name: Deploy device configurations
+  hosts: iosxe
+  gather_facts: false
+
+  tasks:
+    - name: Apply rendered configuration
+      cisco.ios.ios_config:
+        src: "{{ playbook_dir }}/../data/rendered/{{ inventory_hostname }}.cfg"
+        match: line
+        save_when: never
+
+    - name: Configure MOTD banner
+      cisco.ios.ios_banner:
+        banner: motd
+        text: "Welcome to the Ansible Lab!"
+        state: present

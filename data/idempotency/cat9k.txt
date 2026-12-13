@@ -1,0 +1,16 @@
+Using /workspaces/Lab7_Ansible/ansible.cfg as config file
+
+PLAY [Deploy device configurations] ********************************************
+
+TASK [Apply rendered configuration] ********************************************
+ok: [cat9k] => 
+    changed: false
+
+TASK [Configure MOTD banner] ***************************************************
+ok: [cat9k] => 
+    changed: false
+    commands: []
+
+PLAY RECAP *********************************************************************
+cat9k                      : ok=2    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+

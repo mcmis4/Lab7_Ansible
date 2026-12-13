@@ -1,0 +1,12 @@
+LAB7_START
+[STEP 2] Dev Container Started
+GALAXY_OK: cisco.ios
+GALAXY_OK: ansible.netcommon
+PROJECT_SCAFFOLD_OK
+GALAXY_OK: cisco.ios
+GALAXY_OK: ansible.netcommon
+INVENTORY_OK
+VARS_OK
+TEMPLATES_OK
+RENDER_OK:cat8k
+RENDER_OK:cat9k

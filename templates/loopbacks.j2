@@ -1,0 +1,4 @@
+{% for loopback in loopbacks_shared + loopbacks_host %}
+interface {{ loopback.name }}
+ ip address {{ loopback.ip }} {{ loopback.mask }}
+{% endfor %}
