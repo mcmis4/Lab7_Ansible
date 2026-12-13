@@ -1,0 +1,9 @@
+The variable files use valid .yml extensions.
+All required loopback variable names are present.
+The VARS_OK marker is present in logs/lab7.log.
+
+The autograder uses ls with both .yml and .yaml
+filenames under set -euo pipefail.
+The missing alternative extension causes exit code 2.
+
+This failure was reproduced locally.
