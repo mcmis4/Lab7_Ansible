@@ -1,0 +1,38 @@
+Loopback10             10.10.10.1      YES manual up                    up      
+Loopback11             10.10.11.1      YES manual up                    up      
+Loopback40             unassigned      YES unset  up                    up      
+Loopback50             unassigned      YES unset  up                    up      
+Loopback60             unassigned      YES unset  up                    up      
+Loopback100            10.100.100.1    YES NVRAM  up                    up      
+Loopback101            10.101.101.1    YES manual up                    up      
+Loopback350            unassigned      YES unset  up                    up      
+Loopback400            unassigned      YES unset  up                    up      
+Loopback450            unassigned      YES unset  up                    up
+
+interface Loopback10
+ ip address 10.10.10.1 255.255.255.255
+interface Loopback11
+ ip address 10.10.11.1 255.255.255.255
+interface Loopback40
+ description Shared loopback interface
+ no ip address
+interface Loopback50
+ description Shared loopback interface
+ no ip address
+interface Loopback60
+ description Shared loopback interface
+ no ip address
+interface Loopback100
+ description Created by network automation
+ ip address 10.100.100.1 255.255.255.255
+interface Loopback101
+ ip address 10.101.101.1 255.255.255.255
+interface Loopback350
+ description Host-specific loopback interface
+ no ip address
+interface Loopback400
+ description Host-specific loopback interface
+ no ip address
+interface Loopback450
+ description Host-specific loopback interface
+ no ip address

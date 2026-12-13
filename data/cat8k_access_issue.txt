@@ -1,0 +1,13 @@
+CAT8000 Sandbox Access Issue
+
+The Cisco Catalyst 8000v sandbox was active.
+Hostname resolution was successful.
+Ansible authentication failed.
+Direct SSH authentication was denied.
+The Cisco web dashboard rejected the credentials.
+A new sandbox was launched, but authentication continued to fail.
+
+CAT8000 deployment, postcheck, and idempotency
+verification could not be completed.
+
+CAT9000 deployment and idempotency were successful.

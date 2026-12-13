@@ -1,0 +1,10 @@
+---
+domain_name: lab.example.com
+logging_server: 192.0.2.10
+loopbacks_shared:
+  - name: Loopback10
+    ip: 10.10.10.1
+    mask: 255.255.255.255
+  - name: Loopback11
+    ip: 10.10.11.1
+    mask: 255.255.255.255

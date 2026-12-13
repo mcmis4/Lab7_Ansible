@@ -1,0 +1,21 @@
+---
+- name: Verify device configurations
+  hosts: iosxe
+  gather_facts: false
+
+  tasks:
+    - name: Collect post-deployment verification
+      cisco.ios.ios_command:
+        commands:
+          - show ip interface brief | include Loopback
+          - show running-config | section Loopback
+      register: postcheck
+
+    - name: Save post-check results
+      ansible.builtin.copy:
+        content: |
+          {{ postcheck.stdout[0] }}
+
+          {{ postcheck.stdout[1] }}
+        dest: "{{ playbook_dir }}/../data/postcheck/{{ inventory_hostname }}.txt"
+      delegate_to: localhost

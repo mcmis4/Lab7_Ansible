@@ -1,0 +1,6 @@
+---
+hostname: LAB-SWITCH
+loopbacks_host:
+  - name: Loopback101
+    ip: 10.101.101.1
+    mask: 255.255.255.255

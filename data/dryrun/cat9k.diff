@@ -1,0 +1,38 @@
+Using /workspaces/Lab7_Ansible/ansible.cfg as config file
+
+PLAY [Deploy device configurations] ********************************************
+
+TASK [Apply rendered configuration] ********************************************
+changed: [cat9k] => 
+    banners: {}
+    changed: true
+    commands:
+    - ip domain name lab.example.com
+    - logging host 192.0.2.10
+    - banner motd ^Welcome to the Ansible Lab!^
+    - interface Loopback10
+    - ip address 10.10.10.1 255.255.255.255
+    - no shutdown
+    - interface Loopback11
+    - ip address 10.10.11.1 255.255.255.255
+    - no shutdown
+    - interface Loopback101
+    - ip address 10.101.101.1 255.255.255.255
+    - no shutdown
+    updates:
+    - ip domain name lab.example.com
+    - logging host 192.0.2.10
+    - banner motd ^Welcome to the Ansible Lab!^
+    - interface Loopback10
+    - ip address 10.10.10.1 255.255.255.255
+    - no shutdown
+    - interface Loopback11
+    - ip address 10.10.11.1 255.255.255.255
+    - no shutdown
+    - interface Loopback101
+    - ip address 10.101.101.1 255.255.255.255
+    - no shutdown
+
+PLAY RECAP *********************************************************************
+cat9k                      : ok=1    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+

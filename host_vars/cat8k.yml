@@ -1,0 +1,6 @@
+---
+hostname: LAB-ROUTER
+loopbacks_host:
+  - name: Loopback100
+    ip: 10.100.100.1
+    mask: 255.255.255.255

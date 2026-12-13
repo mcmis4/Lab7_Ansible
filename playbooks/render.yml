@@ -1,0 +1,19 @@
+---
+- name: Render device configurations
+  hosts: iosxe
+  gather_facts: false
+  connection: local
+
+  vars_files:
+    - "../group_vars/all.yml"
+    - "../host_vars/{{ inventory_hostname }}.yml"
+
+  tasks:
+    - name: Render combined configuration
+      ansible.builtin.copy:
+        content: |
+          {{ lookup('template', playbook_dir + '/../templates/base.j2') }}
+          {{ lookup('template', playbook_dir + '/../templates/loopbacks.j2') }}
+        dest: "{{ playbook_dir }}/../data/rendered/{{ inventory_hostname }}.cfg"
+      vars:
+        ansible_connection: local
